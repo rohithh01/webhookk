@@ -1,5 +1,9 @@
-public class App{
-  public static void main(String[] args){
-    System.out.print("Java application running");
-  }
+
+public class App {
+
+    public static void main(String[] args) {
+
+        System.out.println("Java Application Running Successfully");
+
+    }
 }
